@@ -1,86 +1,6 @@
 {
-  "updated_at": "2026-11-29T17:29:31.173469+00:00",
+  "updated_at": "2026-11-29T23:17:50.792244+00:00",
   "gh_runs": [
-    {
-      "ts": "2026-10-30T19:25:44.112318+00:00",
-      "level": "OK",
-      "message": "fetch BTC-USD OK — 1300 candles, last=$76,486.13, signal=UP (prob=0.48, thr=0.41)"
-    },
-    {
-      "ts": "2026-10-30T19:25:44.112318+00:00",
-      "level": "OK",
-      "message": "fetch ETH-USD OK — 1300 candles, last=$2,229.02, signal=UP (prob=0.53, thr=0.50)"
-    },
-    {
-      "ts": "2026-10-30T19:25:44.112318+00:00",
-      "level": "OK",
-      "message": "prices.json written"
-    },
-    {
-      "ts": "2026-10-30T19:25:44.112318+00:00",
-      "level": "OK",
-      "message": "Groq insight OK — BTC: Prob_up 0.477 di atas threshold 0.41 menunjukkan sinyal naik, meski RSI 22...."
-    },
-    {
-      "ts": "2026-10-30T19:25:44.112318+00:00",
-      "level": "OK",
-      "message": "prediction.json written"
-    },
-    {
-      "ts": "2026-10-30T19:25:44.112318+00:00",
-      "level": "OK",
-      "message": "pred_log.json updated"
-    },
-    {
-      "ts": "2026-10-30T19:25:44.112318+00:00",
-      "level": "OK",
-      "message": "SVG card built, PNG=134KB"
-    },
-    {
-      "ts": "2026-10-30T19:25:44.112318+00:00",
-      "level": "OK",
-      "message": "Run SUCCESS — 30 Oct 2026, 19:25 UTC"
-    },
-    {
-      "ts": "2026-10-30T23:07:13.101998+00:00",
-      "level": "OK",
-      "message": "fetch BTC-USD OK — 1300 candles, last=$76,965.94, signal=DOWN (prob=0.28, thr=0.41)"
-    },
-    {
-      "ts": "2026-10-30T23:07:13.101998+00:00",
-      "level": "OK",
-      "message": "fetch ETH-USD OK — 1300 candles, last=$2,235.39, signal=DOWN (prob=0.27, thr=0.50)"
-    },
-    {
-      "ts": "2026-10-30T23:07:13.101998+00:00",
-      "level": "OK",
-      "message": "prices.json written"
-    },
-    {
-      "ts": "2026-10-30T23:07:13.101998+00:00",
-      "level": "OK",
-      "message": "Groq insight OK — BTC: Prob_up 0.285 di bawah threshold 0.41 dan EMA12 berada di bawah EMA26, mena..."
-    },
-    {
-      "ts": "2026-10-30T23:07:13.101998+00:00",
-      "level": "OK",
-      "message": "prediction.json written"
-    },
-    {
-      "ts": "2026-10-30T23:07:13.101998+00:00",
-      "level": "OK",
-      "message": "pred_log.json updated"
-    },
-    {
-      "ts": "2026-10-30T23:07:13.101998+00:00",
-      "level": "OK",
-      "message": "SVG card built, PNG=128KB"
-    },
-    {
-      "ts": "2026-10-30T23:07:13.101998+00:00",
-      "level": "OK",
-      "message": "Run SUCCESS — 30 Oct 2026, 23:07 UTC"
-    },
     {
       "ts": "2026-10-31T02:24:17.048835+00:00",
       "level": "OK",
@@ -4360,19 +4280,49 @@
       "ts": "2026-11-29T17:29:31.173469+00:00",
       "level": "OK",
       "message": "Run SUCCESS — 29 Nov 2026, 17:29 UTC"
+    },
+    {
+      "ts": "2026-11-29T23:17:50.792244+00:00",
+      "level": "OK",
+      "message": "fetch BTC-USD OK — 1300 candles, last=$59,092.06, signal=DOWN (prob=0.37, thr=0.41)"
+    },
+    {
+      "ts": "2026-11-29T23:17:50.792244+00:00",
+      "level": "OK",
+      "message": "fetch ETH-USD OK — 1300 candles, last=$1,630.49, signal=UP (prob=0.57, thr=0.50)"
+    },
+    {
+      "ts": "2026-11-29T23:17:50.792244+00:00",
+      "level": "OK",
+      "message": "prices.json written"
+    },
+    {
+      "ts": "2026-11-29T23:17:50.792244+00:00",
+      "level": "OK",
+      "message": "Groq insight OK — BTC: Prob_up 0.375 di bawah threshold 0.41 menunjukkan sinyal turun; RSI 56.3 da..."
+    },
+    {
+      "ts": "2026-11-29T23:17:50.792244+00:00",
+      "level": "OK",
+      "message": "prediction.json written"
+    },
+    {
+      "ts": "2026-11-29T23:17:50.792244+00:00",
+      "level": "OK",
+      "message": "pred_log.json updated"
+    },
+    {
+      "ts": "2026-11-29T23:17:50.792244+00:00",
+      "level": "OK",
+      "message": "SVG card built, PNG=133KB"
+    },
+    {
+      "ts": "2026-11-29T23:17:50.792244+00:00",
+      "level": "OK",
+      "message": "Run SUCCESS — 29 Nov 2026, 23:17 UTC"
     }
   ],
   "discord_runs": [
-    {
-      "ts": "2026-10-30T19:25:44.112318+00:00",
-      "level": "OK",
-      "message": "Discord image sent successfully"
-    },
-    {
-      "ts": "2026-10-30T23:07:13.101998+00:00",
-      "level": "OK",
-      "message": "Discord image sent successfully"
-    },
     {
       "ts": "2026-10-31T02:24:17.048835+00:00",
       "level": "OK",
@@ -4905,6 +4855,11 @@
     },
     {
       "ts": "2026-11-29T17:29:31.173469+00:00",
+      "level": "OK",
+      "message": "Discord image sent successfully"
+    },
+    {
+      "ts": "2026-11-29T23:17:50.792244+00:00",
       "level": "OK",
       "message": "Discord image sent successfully"
     }
