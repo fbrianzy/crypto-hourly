@@ -1,42 +1,6 @@
 {
-  "updated_at": "2026-11-28T20:05:44.268693+00:00",
+  "updated_at": "2026-11-29T01:18:16.440511+00:00",
   "entries": [
-    {
-      "ts": "2026-10-29T21:20:21.227572+00:00",
-      "ticker": "BTC-USD",
-      "signal": "DOWN",
-      "price_prev": 79372.84,
-      "price_next": 76972.06,
-      "prob_up": 0.36335378885269165,
-      "threshold": 0.4100000000000001
-    },
-    {
-      "ts": "2026-10-29T21:20:21.227572+00:00",
-      "ticker": "ETH-USD",
-      "signal": "UP",
-      "price_prev": 2278.6,
-      "price_next": 2213.89,
-      "prob_up": 0.5698915123939514,
-      "threshold": 0.5000000000000002
-    },
-    {
-      "ts": "2026-10-30T01:16:46.352573+00:00",
-      "ticker": "BTC-USD",
-      "signal": "UP",
-      "price_prev": 76972.06,
-      "price_next": 78233.92,
-      "prob_up": 0.5307024717330933,
-      "threshold": 0.4100000000000001
-    },
-    {
-      "ts": "2026-10-30T01:16:46.352573+00:00",
-      "ticker": "ETH-USD",
-      "signal": "UP",
-      "price_prev": 2213.89,
-      "price_next": 2245.16,
-      "prob_up": 0.5563456416130066,
-      "threshold": 0.5000000000000002
-    },
     {
       "ts": "2026-10-30T07:15:10.205680+00:00",
       "ticker": "BTC-USD",
@@ -1968,7 +1932,7 @@
       "ticker": "BTC-USD",
       "signal": "UP",
       "price_prev": 59296.12,
-      "price_next": null,
+      "price_next": 59146.84,
       "prob_up": 0.549373984336853,
       "threshold": 0.4100000000000001
     },
@@ -1977,8 +1941,26 @@
       "ticker": "ETH-USD",
       "signal": "DOWN",
       "price_prev": 1645.01,
-      "price_next": null,
+      "price_next": 1639.6,
       "prob_up": 0.39384180307388306,
+      "threshold": 0.5000000000000002
+    },
+    {
+      "ts": "2026-11-29T01:18:16.440511+00:00",
+      "ticker": "BTC-USD",
+      "signal": "UP",
+      "price_prev": 59146.84,
+      "price_next": null,
+      "prob_up": 0.48135337233543396,
+      "threshold": 0.4100000000000001
+    },
+    {
+      "ts": "2026-11-29T01:18:16.440511+00:00",
+      "ticker": "ETH-USD",
+      "signal": "UP",
+      "price_prev": 1639.6,
+      "price_next": null,
+      "prob_up": 0.5461668968200684,
       "threshold": 0.5000000000000002
     }
   ]
