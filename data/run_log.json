@@ -1,126 +1,6 @@
 {
-  "updated_at": "2026-12-07T08:25:15.507987+00:00",
+  "updated_at": "2026-12-07T22:03:18.874971+00:00",
   "gh_runs": [
-    {
-      "ts": "2026-11-07T11:53:45.999323+00:00",
-      "level": "OK",
-      "message": "fetch BTC-USD OK — 1300 candles, last=$75,911.80, signal=DOWN (prob=0.34, thr=0.41)"
-    },
-    {
-      "ts": "2026-11-07T11:53:45.999323+00:00",
-      "level": "OK",
-      "message": "fetch ETH-USD OK — 1300 candles, last=$2,243.37, signal=DOWN (prob=0.43, thr=0.50)"
-    },
-    {
-      "ts": "2026-11-07T11:53:45.999323+00:00",
-      "level": "OK",
-      "message": "prices.json written"
-    },
-    {
-      "ts": "2026-11-07T11:53:45.999323+00:00",
-      "level": "OK",
-      "message": "Groq insight OK — BTC: Prob_up 0.339 di bawah threshold 0.41 menunjukkan sinyal jual; RSI 55.5 dan..."
-    },
-    {
-      "ts": "2026-11-07T11:53:45.999323+00:00",
-      "level": "OK",
-      "message": "prediction.json written"
-    },
-    {
-      "ts": "2026-11-07T11:53:45.999323+00:00",
-      "level": "OK",
-      "message": "pred_log.json updated"
-    },
-    {
-      "ts": "2026-11-07T11:53:45.999323+00:00",
-      "level": "OK",
-      "message": "SVG card built, PNG=116KB"
-    },
-    {
-      "ts": "2026-11-07T11:53:45.999323+00:00",
-      "level": "OK",
-      "message": "Run SUCCESS — 07 Nov 2026, 11:53 UTC"
-    },
-    {
-      "ts": "2026-11-07T17:36:17.892628+00:00",
-      "level": "OK",
-      "message": "fetch BTC-USD OK — 1300 candles, last=$75,707.01, signal=UP (prob=0.46, thr=0.41)"
-    },
-    {
-      "ts": "2026-11-07T17:36:17.892628+00:00",
-      "level": "OK",
-      "message": "fetch ETH-USD OK — 1300 candles, last=$2,232.51, signal=UP (prob=0.69, thr=0.50)"
-    },
-    {
-      "ts": "2026-11-07T17:36:17.892628+00:00",
-      "level": "OK",
-      "message": "prices.json written"
-    },
-    {
-      "ts": "2026-11-07T17:36:17.892628+00:00",
-      "level": "OK",
-      "message": "Groq insight OK — BTC: Prob_up 0.455 di atas threshold 0.41 menunjukkan sinyal naik, namun RSI 45...."
-    },
-    {
-      "ts": "2026-11-07T17:36:17.892628+00:00",
-      "level": "OK",
-      "message": "prediction.json written"
-    },
-    {
-      "ts": "2026-11-07T17:36:17.892628+00:00",
-      "level": "OK",
-      "message": "pred_log.json updated"
-    },
-    {
-      "ts": "2026-11-07T17:36:17.892628+00:00",
-      "level": "OK",
-      "message": "SVG card built, PNG=134KB"
-    },
-    {
-      "ts": "2026-11-07T17:36:17.892628+00:00",
-      "level": "OK",
-      "message": "Run SUCCESS — 07 Nov 2026, 17:36 UTC"
-    },
-    {
-      "ts": "2026-11-07T21:05:31.712423+00:00",
-      "level": "OK",
-      "message": "fetch BTC-USD OK — 1300 candles, last=$75,559.80, signal=UP (prob=0.51, thr=0.41)"
-    },
-    {
-      "ts": "2026-11-07T21:05:31.712423+00:00",
-      "level": "OK",
-      "message": "fetch ETH-USD OK — 1300 candles, last=$2,224.72, signal=UP (prob=0.52, thr=0.50)"
-    },
-    {
-      "ts": "2026-11-07T21:05:31.712423+00:00",
-      "level": "OK",
-      "message": "prices.json written"
-    },
-    {
-      "ts": "2026-11-07T21:05:31.712423+00:00",
-      "level": "OK",
-      "message": "Groq insight OK — BTC: Prob_up 0.513 melewati threshold 0.41, sinyal naik. RSI 27.5 menunjukkan ko..."
-    },
-    {
-      "ts": "2026-11-07T21:05:31.712423+00:00",
-      "level": "OK",
-      "message": "prediction.json written"
-    },
-    {
-      "ts": "2026-11-07T21:05:31.712423+00:00",
-      "level": "OK",
-      "message": "pred_log.json updated"
-    },
-    {
-      "ts": "2026-11-07T21:05:31.712423+00:00",
-      "level": "OK",
-      "message": "SVG card built, PNG=144KB"
-    },
-    {
-      "ts": "2026-11-07T21:05:31.712423+00:00",
-      "level": "OK",
-      "message": "Run SUCCESS — 07 Nov 2026, 21:05 UTC"
-    },
     {
       "ts": "2026-11-08T00:38:16.094051+00:00",
       "level": "OK",
@@ -3760,24 +3640,49 @@
       "ts": "2026-12-07T08:25:15.507987+00:00",
       "level": "OK",
       "message": "Run SUCCESS — 07 Dec 2026, 08:25 UTC"
+    },
+    {
+      "ts": "2026-12-07T22:03:18.874971+00:00",
+      "level": "OK",
+      "message": "fetch BTC-USD OK — 1300 candles, last=$47,647.51, signal=UP (prob=0.42, thr=0.41)"
+    },
+    {
+      "ts": "2026-12-07T22:03:18.874971+00:00",
+      "level": "OK",
+      "message": "fetch ETH-USD OK — 1300 candles, last=$1,449.70, signal=UP (prob=0.50, thr=0.50)"
+    },
+    {
+      "ts": "2026-12-07T22:03:18.874971+00:00",
+      "level": "OK",
+      "message": "prices.json written"
+    },
+    {
+      "ts": "2026-12-07T22:03:18.874971+00:00",
+      "level": "OK",
+      "message": "Groq insight OK — BTC: Prob_up 0.420 melewati threshold 0.41 menunjukkan sinyal naik, didukung ole..."
+    },
+    {
+      "ts": "2026-12-07T22:03:18.874971+00:00",
+      "level": "OK",
+      "message": "prediction.json written"
+    },
+    {
+      "ts": "2026-12-07T22:03:18.874971+00:00",
+      "level": "OK",
+      "message": "pred_log.json updated"
+    },
+    {
+      "ts": "2026-12-07T22:03:18.874971+00:00",
+      "level": "OK",
+      "message": "SVG card built, PNG=121KB"
+    },
+    {
+      "ts": "2026-12-07T22:03:18.874971+00:00",
+      "level": "OK",
+      "message": "Run SUCCESS — 07 Dec 2026, 22:03 UTC"
     }
   ],
   "discord_runs": [
-    {
-      "ts": "2026-11-07T11:53:45.999323+00:00",
-      "level": "OK",
-      "message": "Discord image sent successfully"
-    },
-    {
-      "ts": "2026-11-07T17:36:17.892628+00:00",
-      "level": "OK",
-      "message": "Discord image sent successfully"
-    },
-    {
-      "ts": "2026-11-07T21:05:31.712423+00:00",
-      "level": "OK",
-      "message": "Discord image sent successfully"
-    },
     {
       "ts": "2026-11-08T00:38:16.094051+00:00",
       "level": "OK",
@@ -4230,6 +4135,11 @@
     },
     {
       "ts": "2026-12-07T08:25:15.507987+00:00",
+      "level": "OK",
+      "message": "Discord image sent successfully"
+    },
+    {
+      "ts": "2026-12-07T22:03:18.874971+00:00",
       "level": "OK",
       "message": "Discord image sent successfully"
     }
