@@ -1,12 +1,19 @@
 name: Hourly Data & Prediction
 
 on:
+  # Cadangan: GitHub sering menunda/drop cron. Pemicu utama = cron-job.org (workflow_dispatch).
   schedule:
-    - cron: '3,18,33,48 * * * *' 
+    - cron: '3,18,33,48 * * * *'
   workflow_dispatch:
 
 permissions:
   contents: write
+
+# Hanya satu run pada satu waktu; run berikutnya antre (tidak dibatalkan),
+# lalu di-skip oleh guard kalau run sebelumnya baru selesai.
+concurrency:
+  group: hourly-update
+  cancel-in-progress: false
 
 jobs:
   update:
@@ -17,7 +24,24 @@ jobs:
         with:
           fetch-depth: 0
 
+      - name: Guard - skip if last run < 13 minutes
+        id: guard
+        run: |
+          FILE="data/_timestamp.txt"
+          echo "skip=false" >> "$GITHUB_OUTPUT"
+          if [ -f "$FILE" ]; then
+            LAST=$(date -u -d "$(cat $FILE)" +%s 2>/dev/null || echo 0)
+            NOW=$(date -u +%s)
+            DIFF=$(( NOW - LAST ))
+            echo "Last run was $DIFF seconds ago"
+            if [ "$DIFF" -lt 780 ]; then
+              echo "Recent run detected (< 13 min). Skipping the rest of this job."
+              echo "skip=true" >> "$GITHUB_OUTPUT"
+            fi
+          fi
+
       - name: Cache pip
+        if: steps.guard.outputs.skip != 'true'
         uses: actions/cache@v4
         with:
           path: ~/.cache/pip
@@ -26,33 +50,23 @@ jobs:
             ${{ runner.os }}-pip-
 
       - name: Set up Python
+        if: steps.guard.outputs.skip != 'true'
         uses: actions/setup-python@v5
         with:
           python-version: '3.11'
 
       - name: Install dependencies
+        if: steps.guard.outputs.skip != 'true'
         run: |
           python -m pip install --upgrade pip
           pip install -r requirements.txt
 
-      - name: Guard - skip if last run < 13 minutes
-        run: |
-          FILE="data/_timestamp.txt"
-          if [ -f "$FILE" ]; then
-            LAST=$(date -u -d "$(cat $FILE)" +%s || true)
-            NOW=$(date -u +%s)
-            DIFF=$(( NOW - LAST ))
-            echo "Last run was $DIFF seconds ago"
-            if [ $DIFF -lt 780 ]; then
-              echo "Recent run detected (< 13 min). Skipping this schedule."
-              exit 0
-            fi
-          fi
-
       - name: Install cairosvg system deps
+        if: steps.guard.outputs.skip != 'true'
         run: sudo apt-get install -y libcairo2
 
       - name: Write logs auth config (SHA-256 hashed)
+        if: steps.guard.outputs.skip != 'true'
         env:
           LOGS_USERNAME: ${{ secrets.LOGS_USERNAME }}
           LOGS_PASSWORD: ${{ secrets.LOGS_PASSWORD }}
@@ -69,6 +83,7 @@ jobs:
           PYEOF
 
       - name: Generate data & prediction
+        if: steps.guard.outputs.skip != 'true'
         env:
           DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
@@ -77,6 +92,7 @@ jobs:
           date -u +"%Y-%m-%dT%H:%M:%SZ" > data/_timestamp.txt
 
       - name: Commit & push (as fbrianzy)
+        if: steps.guard.outputs.skip != 'true'
         run: |
           git config user.name "fbrianzy"
           git config user.email "164667693+fbrianzy@users.noreply.github.com"
@@ -85,4 +101,5 @@ jobs:
           git push || echo "Nothing to push"
 
       - name: Show last commit (debug)
+        if: steps.guard.outputs.skip != 'true'
         run: git log -1 --pretty=fuller
