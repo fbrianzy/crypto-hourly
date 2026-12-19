@@ -1,25 +1,25 @@
 {
-  "generated_at_utc": "2026-12-19T23:22:47.841154+00:00",
+  "generated_at_utc": "2026-12-19T23:37:45.990372+00:00",
   "next_1h_prediction": {
     "BTC-USD": "UP",
     "ETH-USD": "DOWN"
   },
   "method": "xgboost_tuned_threshold_BTC29f_ETH37f",
   "note": "UP=prob_up>=threshold, DOWN=prob_up<threshold. Threshold tuned for best Macro F1.",
-  "ai_insight": "BTC: Prob_up 0.480 di atas threshold 0.41 menandakan sinyal naik, meskipun momentum 1H sedikit negatif, EMA12 masih di atas EMA26 dan harga berada di bawah tengah Bollinger Band, menunjukkan potensi breakout ke atas.  \nETH: Prob_up 0.445 di bawah threshold 0.50 memberi sinyal turun; RSI 44.1 dan momentum 1H negatif menambah konfirmasi, walaupun EMA12 masih di atas EMA26 dan BB di bawah tengah, menandakan tekanan jual masih kuat.",
+  "ai_insight": "BTC: Prob_up 0.484 di atas threshold 0.41 menunjukkan sinyal naik; harga $47,072.72, RSI 51.6, momentum 1H negatif namun 3H positif, EMA12 di atas EMA26, dan BB di bawah mid menegaskan potensi kenaikan.  \nETH: Prob_up 0.396 di bawah threshold 0.50 menandakan sinyal turun; harga $1,563.16, RSI 46.5, momentum 1H dan 3H positif, EMA12 di atas EMA26, dan BB di atas mid memperkuat indikasi penurunan.",
   "indicators": {
     "BTC-USD": {
-      "last": 47087.72,
-      "mom_1h": -0.09598378714172906,
-      "mom_3h": 0.2742395803653208,
-      "sma12": 47087.72,
-      "ema12": 47049.6608649833,
-      "ema26": 46776.74701703774,
-      "rsi14": 52.26992499229392,
-      "bb_lo": 46826.55815576502,
-      "bb_mid": 47089.3815,
-      "bb_hi": 47352.204844234984,
-      "prob_up": 0.48007044196128845,
+      "last": 47072.72,
+      "mom_1h": -0.1278086502523923,
+      "mom_3h": 0.2422967809750265,
+      "sma12": 47072.72,
+      "ema12": 47047.35317267561,
+      "ema26": 46775.63590592663,
+      "rsi14": 51.60709454889779,
+      "bb_lo": 46825.702604746795,
+      "bb_mid": 47088.6315,
+      "bb_hi": 47351.56039525321,
+      "prob_up": 0.48393017053604126,
       "threshold": 0.4100000000000001,
       "votes": 2,
       "vote_map": {
@@ -31,25 +31,25 @@
       }
     },
     "ETH-USD": {
-      "last": 1560.54,
-      "mom_1h": -0.05827916359794072,
-      "mom_3h": 0.7716697124481087,
-      "sma12": 1560.54,
-      "ema12": 1556.4300780455374,
-      "ema26": 1544.8084122242649,
-      "rsi14": 44.05335309373845,
-      "bb_lo": 1544.8704508434175,
-      "bb_mid": 1560.544,
-      "bb_hi": 1576.2175491565827,
-      "prob_up": 0.44461411237716675,
+      "last": 1563.16,
+      "mom_1h": 0.10951359313458031,
+      "mom_3h": 0.9408558753446705,
+      "sma12": 1563.16,
+      "ema12": 1556.8331549686143,
+      "ema26": 1545.002486298339,
+      "rsi14": 46.53158086893036,
+      "bb_lo": 1544.957856158569,
+      "bb_mid": 1560.675,
+      "bb_hi": 1576.3921438414309,
+      "prob_up": 0.396321177482605,
       "threshold": 0.5000000000000002,
       "votes": 2,
       "vote_map": {
-        "mom_1h": false,
+        "mom_1h": true,
         "mom_3h": true,
         "ema_x": true,
         "rsi": true,
-        "bb_pos": false
+        "bb_pos": true
       }
     }
   }
