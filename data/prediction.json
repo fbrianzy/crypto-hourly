@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-19T17:30:10.466628+00:00",
+  "generated_at_utc": "2026-12-19T17:52:58.660259+00:00",
   "next_1h_prediction": {
     "BTC-USD": "DOWN",
     "ETH-USD": "DOWN"
   },
   "method": "xgboost_tuned_threshold_BTC29f_ETH37f",
   "note": "UP=prob_up>=threshold, DOWN=prob_up<threshold. Threshold tuned for best Macro F1.",
-  "ai_insight": "BTC: Prob_up 0.376 di bawah threshold 0.41 menunjukkan sinyal turun, RSI 64.9 menandakan overbought, dan EMA12>EMA26 menegaskan tren menurun.  \nETH: Prob_up 0.429 masih di bawah threshold 0.50, RSI 55.6 netral, namun EMA12>EMA26 dan momentum 3H positif menunjukkan potensi koreksi jangka pendek.",
+  "ai_insight": "BTC: Prob_up 0.376 di bawah threshold 0.41, RSI 64.9 menunjukkan overbought, momentum 1H positif namun 3H negatif, EMA12>EMA26 dan BB di atas mid menegaskan sinyal turun.  \nETH: Prob_up 0.429 masih di bawah threshold 0.50, RSI 55.6 netral, momentum 1H dan 3H positif, namun EMA12>EMA26 dan BB di atas mid tetap mendukung sinyal turun.",
   "indicators": {
     "BTC-USD": {
       "last": 47215.04,
