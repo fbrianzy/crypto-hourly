@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T00:07:46.326459+00:00",
+  "updated_at": "2026-12-25T00:22:42.201176+00:00",
   "gh_runs": [
     {
       "ts": "2026-11-25T00:46:10.613166+00:00",
@@ -37400,6 +37400,46 @@
       "ts": "2026-12-25T00:07:46.326459+00:00",
       "level": "OK",
       "message": "Run SUCCESS — 25 Dec 2026, 00:07 UTC"
+    },
+    {
+      "ts": "2026-12-25T00:22:42.201176+00:00",
+      "level": "OK",
+      "message": "fetch BTC-USD OK — 1300 candles, last=$49,190.21, signal=DOWN (prob=0.35, thr=0.41)"
+    },
+    {
+      "ts": "2026-12-25T00:22:42.201176+00:00",
+      "level": "OK",
+      "message": "fetch ETH-USD OK — 1300 candles, last=$1,557.60, signal=DOWN (prob=0.46, thr=0.50)"
+    },
+    {
+      "ts": "2026-12-25T00:22:42.201176+00:00",
+      "level": "OK",
+      "message": "prices.json written"
+    },
+    {
+      "ts": "2026-12-25T00:22:42.201176+00:00",
+      "level": "OK",
+      "message": "Groq insight OK — BTC: Prob_up 0.350 di bawah threshold 0.41 menunjukkan sinyal turun, meski momen..."
+    },
+    {
+      "ts": "2026-12-25T00:22:42.201176+00:00",
+      "level": "OK",
+      "message": "prediction.json written"
+    },
+    {
+      "ts": "2026-12-25T00:22:42.201176+00:00",
+      "level": "OK",
+      "message": "pred_log.json updated"
+    },
+    {
+      "ts": "2026-12-25T00:22:42.201176+00:00",
+      "level": "OK",
+      "message": "SVG card built, PNG=133KB"
+    },
+    {
+      "ts": "2026-12-25T00:22:42.201176+00:00",
+      "level": "OK",
+      "message": "Run SUCCESS — 25 Dec 2026, 00:22 UTC"
     }
   ],
   "discord_runs": [
@@ -42075,6 +42115,11 @@
     },
     {
       "ts": "2026-12-25T00:07:46.326459+00:00",
+      "level": "OK",
+      "message": "Discord image sent successfully"
+    },
+    {
+      "ts": "2026-12-25T00:22:42.201176+00:00",
       "level": "OK",
       "message": "Discord image sent successfully"
     }
