@@ -1,25 +1,25 @@
 {
-  "generated_at_utc": "2026-12-25T01:22:41.942995+00:00",
+  "generated_at_utc": "2026-12-25T01:37:39.002597+00:00",
   "next_1h_prediction": {
     "BTC-USD": "DOWN",
     "ETH-USD": "DOWN"
   },
   "method": "xgboost_tuned_threshold_BTC29f_ETH37f",
   "note": "UP=prob_up>=threshold, DOWN=prob_up<threshold. Threshold tuned for best Macro F1.",
-  "ai_insight": "BTC: Prob_up 0.384 di bawah threshold 0.41 menandakan sinyal turun; RSI 64.3 menunjukkan overbought, EMA12 di atas EMA26 dan BB di atas mid memperkuat tren turun.  \nETH: Prob_up 0.400 di bawah threshold 0.50 menandakan sinyal turun; RSI 51.0 netral, EMA12 di atas EMA26 dan BB di atas mid mengindikasikan potensi penurunan lebih lanjut.",
+  "ai_insight": "BTC: Prob_up 0.381 di bawah threshold 0.41 menandakan sinyal turun; RSI 64 menunjukkan kondisi overbought, momentum 1‑jam positif namun masih melewati EMA12>EMA26 dan berada di atas tengah Bollinger Band, sehingga potensi koreksi pendek masih tinggi.  \nETH: Prob_up 0.415 di bawah threshold 0.50 menguat sinyal turun; RSI 51 netral, momentum 1‑jam positif, EMA12>EMA26 dan berada di atas tengah BB, menandakan tekanan jual masih kuat meski tidak terlalu overbought.",
   "indicators": {
     "BTC-USD": {
-      "last": 49422.22,
-      "mom_1h": 0.22552772697213008,
-      "mom_3h": 0.812152071421246,
-      "sma12": 49422.22,
-      "ema12": 48928.290708254965,
-      "ema26": 48452.25281031648,
-      "rsi14": 64.32523862508047,
-      "bb_lo": 47454.17847767242,
-      "bb_mid": 48687.985499999995,
-      "bb_hi": 49921.79252232757,
-      "prob_up": 0.38381510972976685,
+      "last": 49390.95,
+      "mom_1h": 0.16211389707896373,
+      "mom_3h": 0.748367077641654,
+      "sma12": 49390.95,
+      "ema12": 48923.47993902419,
+      "ema26": 48449.936514020184,
+      "rsi14": 64.04474605932447,
+      "bb_lo": 47456.45933079645,
+      "bb_mid": 48686.422,
+      "bb_hi": 49916.384669203544,
+      "prob_up": 0.3813748359680176,
       "threshold": 0.4100000000000001,
       "votes": 2,
       "vote_map": {
@@ -41,7 +41,7 @@
       "bb_lo": 1533.9497380256403,
       "bb_mid": 1560.1635,
       "bb_hi": 1586.37726197436,
-      "prob_up": 0.3995075225830078,
+      "prob_up": 0.41484323143959045,
       "threshold": 0.5000000000000002,
       "votes": 2,
       "vote_map": {
