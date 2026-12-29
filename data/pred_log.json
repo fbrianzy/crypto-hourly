@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T02:53:01.594659+00:00",
+  "updated_at": "2026-12-29T03:08:14.117434+00:00",
   "entries": [
     {
       "ts": "2026-11-29T08:52:18.157695+00:00",
@@ -23658,7 +23658,7 @@
       "ticker": "BTC-USD",
       "signal": "UP",
       "price_prev": 48821.31,
-      "price_next": null,
+      "price_next": 48817.86,
       "prob_up": 0.4956209063529968,
       "threshold": 0.4100000000000001
     },
@@ -23667,8 +23667,26 @@
       "ticker": "ETH-USD",
       "signal": "DOWN",
       "price_prev": 1571.01,
-      "price_next": null,
+      "price_next": 1573.38,
       "prob_up": 0.43406760692596436,
+      "threshold": 0.5000000000000002
+    },
+    {
+      "ts": "2026-12-29T03:08:14.117434+00:00",
+      "ticker": "BTC-USD",
+      "signal": "DOWN",
+      "price_prev": 48817.86,
+      "price_next": null,
+      "prob_up": 0.40580713748931885,
+      "threshold": 0.4100000000000001
+    },
+    {
+      "ts": "2026-12-29T03:08:14.117434+00:00",
+      "ticker": "ETH-USD",
+      "signal": "DOWN",
+      "price_prev": 1573.38,
+      "price_next": null,
+      "prob_up": 0.4315820336341858,
       "threshold": 0.5000000000000002
     }
   ]
