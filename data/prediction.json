@@ -1,25 +1,25 @@
 {
-  "generated_at_utc": "2026-12-30T06:52:56.003611+00:00",
+  "generated_at_utc": "2026-12-30T07:08:13.280442+00:00",
   "next_1h_prediction": {
     "BTC-USD": "DOWN",
-    "ETH-USD": "DOWN"
+    "ETH-USD": "UP"
   },
   "method": "xgboost_tuned_threshold_BTC29f_ETH37f",
   "note": "UP=prob_up>=threshold, DOWN=prob_up<threshold. Threshold tuned for best Macro F1.",
-  "ai_insight": "BTC: Prob_up 0.383 di bawah threshold 0.41 menandakan sinyal turun. Harga $48,603.47, RSI 61.2, momentum 1H negatif, 3H positif, EMA12 di bawah EMA26, dan berada di atas tengah Bollinger Band.  \n\nETH: Prob_up 0.472 masih di bawah threshold 0.50 sehingga sinyal turun. Harga $1,569.48, RSI 67.7, momentum 1H negatif, 3H positif, EMA12 di atas EMA26, dan berada di atas tengah Bollinger Band.",
+  "ai_insight": "BTC: Prob_up 0.405 di bawah threshold 0.41 memberi sinyal DOWN; RSI 64.3 menandakan overbought, EMA12<EMA26 dan BB di atas mid memperkuat tren turun.  \nETH: Prob_up 0.530 di atas threshold 0.50 menandakan sinyal UP; RSI 73.7 menunjukkan overbought, EMA12>EMA26 dan BB di atas mid mendukung momentum naik.",
   "indicators": {
     "BTC-USD": {
-      "last": 48603.47,
-      "mom_1h": -0.0492726019039047,
-      "mom_3h": 1.5798297760638125,
-      "sma12": 48603.47,
-      "ema12": 48214.36024680125,
-      "ema26": 48274.63875125715,
-      "rsi14": 61.2135447249951,
-      "bb_lo": 47684.66658596264,
-      "bb_mid": 48134.759000000005,
-      "bb_hi": 48584.85141403737,
-      "prob_up": 0.382560670375824,
+      "last": 48556.22,
+      "mom_1h": -0.10909446247370225,
+      "mom_3h": 1.417935620914701,
+      "sma12": 48556.22,
+      "ema12": 48267.706481021174,
+      "ema26": 48295.893055004904,
+      "rsi14": 64.29489222166265,
+      "bb_lo": 47663.42046263153,
+      "bb_mid": 48151.2695,
+      "bb_hi": 48639.11853736847,
+      "prob_up": 0.40477409958839417,
       "threshold": 0.4100000000000001,
       "votes": 2,
       "vote_map": {
@@ -31,24 +31,24 @@
       }
     },
     "ETH-USD": {
-      "last": 1569.48,
-      "mom_1h": -0.2605523710265678,
-      "mom_3h": 2.091952228553584,
-      "sma12": 1569.48,
-      "ema12": 1548.9887029067586,
-      "ema26": 1548.2792658724904,
-      "rsi14": 67.70123643704267,
-      "bb_lo": 1520.2696279402105,
-      "bb_mid": 1542.8754999999999,
-      "bb_hi": 1565.4813720597892,
-      "prob_up": 0.4715430736541748,
+      "last": 1566.55,
+      "mom_1h": -0.21720298606334731,
+      "mom_3h": 1.599335879991437,
+      "sma12": 1566.55,
+      "ema12": 1551.7529261282043,
+      "ema26": 1549.665575396339,
+      "rsi14": 73.73917823278829,
+      "bb_lo": 1518.8465887842558,
+      "bb_mid": 1543.882,
+      "bb_hi": 1568.9174112157443,
+      "prob_up": 0.5304862856864929,
       "threshold": 0.5000000000000002,
-      "votes": 2,
+      "votes": 3,
       "vote_map": {
         "mom_1h": false,
         "mom_3h": true,
         "ema_x": true,
-        "rsi": true,
+        "rsi": false,
         "bb_pos": true
       }
     }
